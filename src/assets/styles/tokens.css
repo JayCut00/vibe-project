@@ -1,0 +1,83 @@
+:root {
+  color-scheme: dark;
+
+  /* ---- Onyx base ------------------------------------------------------ */
+  --onyx-1000: #050608;
+  --onyx-950: #08090c;
+  --onyx-900: #0b0d11;
+  --onyx-850: #0f1217;
+  --onyx-800: #141821;
+  --onyx-700: #1a1f2a;
+
+  /* ---- Glass surfaces ------------------------------------------------- */
+  --glass-strong: rgb(24 28 36 / 72%);
+  --glass: rgb(19 23 30 / 56%);
+  --glass-soft: rgb(255 255 255 / 4%);
+  --glass-border: rgb(255 255 255 / 9%);
+  --glass-border-strong: rgb(255 255 255 / 16%);
+  --glass-highlight: rgb(255 255 255 / 22%);
+  --glass-blur: 18px;
+  --glass-blur-strong: 28px;
+
+  /* ---- Accent: warm brass --------------------------------------------- */
+  --accent: #f2b354;
+  --accent-strong: #ffcd7a;
+  --accent-deep: #c4842a;
+  --accent-soft: rgb(242 179 84 / 14%);
+  --accent-glow: rgb(242 179 84 / 30%);
+
+  /* ---- Secondary: deep jade ------------------------------------------ */
+  --jade: #4fd6a4;
+  --jade-soft: rgb(79 214 164 / 12%);
+
+  /* ---- Text ----------------------------------------------------------- */
+  --text: #f4f6f9;
+  --text-secondary: #c3c9d3;
+  /* Muted copy (meta rows, badges, footer) must clear 4.5:1 on glass tiles. */
+  --text-muted: #a0a9b7;
+  --text-faint: #5f6877;
+
+  /* ---- Status --------------------------------------------------------- */
+  --success: #4fd6a4;
+  --danger: #ff7a6b;
+
+  /* ---- Typography ----------------------------------------------------- */
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+  --font-display:
+    'Segoe UI Variable Display', 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.125rem;
+  --step-2: 1.375rem;
+  --step-3: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
+  --step-4: clamp(2.25rem, 1.6rem + 3vw, 3.75rem);
+
+  /* ---- Spacing (4px scale) -------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* ---- Radii ---------------------------------------------------------- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---- Elevation ------------------------------------------------------ */
+  --shadow-glass: inset 0 1px 0 rgb(255 255 255 / 6%), 0 24px 48px -28px rgb(0 0 0 / 80%);
+  --shadow-lift: inset 0 1px 0 rgb(255 255 255 / 10%), 0 28px 56px -24px rgb(0 0 0 / 85%);
+  --shadow-glow: 0 0 0 1px var(--accent-soft), 0 18px 48px -20px var(--accent-glow);
+
+  /* ---- Layout --------------------------------------------------------- */
+  --content-max: 1120px;
+  --page-pad: clamp(1rem, 4vw, 2rem);
+  --tap-min: 48px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 220ms;
+}
